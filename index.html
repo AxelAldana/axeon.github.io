@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AXEON - Diseña el cambio</title>
+    <!-- Fuentes desde CDN (Tablet-Friendly) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Orbitron para la Marca + Plus Jakarta Sans para el texto general -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Archivo CSS Externo -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="brand">
+                <svg class="logo-svg" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g id="navbar-logo-brackets">
+                        <!-- Lado Titanio / Blanco (<) - Origami Dinámico adaptado a CSS Variables -->
+                        <g transform="translate(0, -25)">
+                            <path d="M 230,110 L 70,250 L 230,190 Z" fill="var(--origami-w1)"/>
+                            <path d="M 70,250 L 150,250 L 230,190 Z" fill="var(--origami-w2)"/>
+                            <path d="M 70,250 L 150,250 L 230,310 Z" fill="var(--origami-w3)"/>
+                            <path d="M 70,250 L 230,390 L 230,310 Z" fill="var(--origami-w4)"/>
+                        </g>
+                        
+                        <!-- Lado Verde (>) - Origami Dinámico adaptado a CSS Variables -->
+                        <g transform="translate(0, 25)">
+                            <path d="M 270,110 L 430,250 L 270,190 Z" fill="var(--origami-g1)"/>
+                            <path d="M 430,250 L 350,250 L 270,190 Z" fill="var(--origami-g2)"/>
+                            <path d="M 430,250 L 350,250 L 270,310 Z" fill="var(--origami-g3)"/>
+                            <path d="M 430,250 L 270,390 L 270,310 Z" fill="var(--origami-g4)"/>
+                        </g>
+                    </g>
+                </svg>
+                <span class="brand-name" id="ui-brand-name"></span>
+            </a>
+            
+            <div class="nav-actions">
+                <!-- BOTÓN INTERRUPTOR DE TEMA (DARK/LIGHT) -->
+                <button id="theme-switcher-btn" class="theme-toggle-btn" aria-label="Cambiar modo de color">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+                
+                <button class="nav-toggle" id="nav-menu-toggle" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+
+            <ul class="nav-menu" id="nav-links-target">
+                <li><a href="#" class="nav-link active">Inicio</a></li>
+                <li><a href="#soluciones" class="nav-link">Soluciones</a></li>
+                <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                <li><a href="#pilares" class="nav-link">Pilares</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1 class="hero-title" id="ui-hero-title">
+                    Diseña el 
+                    <span id="ui-hero-subtitle">cambio.</span>
+                </h1>
+                <p class="hero-description" id="ui-hero-desc">
+                    Desarrollamos ecosistemas de software a la medida y arquitectura de sistemas de alta disponibilidad para empresas que exigen consistencia y rendimiento.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contacto" class="btn btn-primary">Iniciar Proyecto <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#soluciones" class="btn btn-secondary">Ver Soluciones</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <svg class="hero-svg-large" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g id="hero-logo-brackets">
+                        <!-- Lado Titanio / Blanco (<) -->
+                        <g transform="translate(0, -25)">
+                            <path d="M 230,110 L 70,250 L 230,190 Z" fill="var(--origami-w1)"/>
+                            <path d="M 70,250 L 150,250 L 230,190 Z" fill="var(--origami-w2)"/>
+                            <path d="M 70,250 L 150,250 L 230,310 Z" fill="var(--origami-w3)"/>
+                            <path d="M 70,250 L 230,390 L 230,310 Z" fill="var(--origami-w4)"/>
+                        </g>
+                        <!-- Lado Verde (>) -->
+                        <g transform="translate(0, 25)">
+                            <path d="M 270,110 L 430,250 L 270,190 Z" fill="var(--origami-g1)"/>
+                            <path d="M 430,250 L 350,250 L 270,190 Z" fill="var(--origami-g2)"/>
+                            <path d="M 430,250 L 350,250 L 270,310 Z" fill="var(--origami-g3)"/>
+                            <path d="M 430,250 L 270,390 L 270,310 Z" fill="var(--origami-g4)"/>
+                        </g>
+                    </g>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- NOSOTROS (IDENTIDAD ESTRATÉGICA) -->
+    <section class="about section-padding" id="nosotros">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Sobre AXEON</span>
+                <h2 class="section-title">Ingeniería lógica pensada para resolver desafíos complejos de negocio.</h2>
+            </div>
+            
+            <!-- Grid de Misión, Visión y Enfoque -->
+            <div class="corporate-grid">
+                <div class="corp-card statement-card">
+                    <div class="corp-icon-wrapper"><i class="fa-solid fa-bullseye"></i></div>
+                    <h3>Nuestra Misión</h3>
+                    <p>Proveer soluciones de software robustas y consultoría de sistemas de alta gama mediante el uso de ingeniería limpia y metodologías ágiles, garantizando la continuidad operativa y la escalabilidad modular de infraestructuras empresariales críticas.</p>
+                </div>
+                
+                <div class="corp-card statement-card">
+                    <div class="corp-icon-wrapper"><i class="fa-solid fa-eye"></i></div>
+                    <h3>Nuestra Visión</h3>
+                    <p>Ser el aliado tecnológico de referencia en el diseño de arquitectura lógica y migración de sistemas transaccionales distribuidos, reconocidos globalmente por la precisión en el código, el blindaje de la información y la solidez técnica de nuestros ingenieros.</p>
+                </div>
+                
+                <div class="corp-card focus-card full-width-card">
+                    <div class="focus-content">
+                        <span class="section-tag-small">Por qué existimos</span>
+                        <h3>El Manifiesto de la Estructura Sólida</h3>
+                        <p>Creemos firmemente que el software moderno no solo debe solucionar un problema inmediato; debe ser diseñado como una pieza de infraestructura capaz de resistir cargas operativas masivas, cambios lógicos concurrentes y transformaciones del ecosistema digital sin perder velocidad ni consistencia transaccional.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOLUCIONES -->
+    <section class="services section-padding" id="soluciones">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Capacidades Técnicas</span>
+                <h2 class="section-title">Soluciones de software corporativas</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fa-solid fa-layer-group service-icon"></i>
+                    <h3>Sistemas Core a la Medida</h3>
+                    <p>Modelado de reglas de negocio complejas, motores financieros eficientes y arquitecturas distribuidas preparadas para alta concurrencia de datos.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-network-wired service-icon"></i>
+                    <h3>Integración y Pasarelas</h3>
+                    <p>Diseño y construcción de APIs empresariales y orquestadores de flujos para servicios programados complejos de forma segura y automatizada.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-code-branch service-icon"></i>
+                    <h3>Migraciones Tecnológicas</h3>
+                    <p>Estrategia y refactorización técnica de código heredado, especializándonos en la modernización controlada hacia entornos optimizados de última generación.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-shield-halved service-icon"></i>
+                    <h3>Auditoría y Consultoría</h3>
+                    <p>Evaluación estructural de bases de datos, planes lógicos de contingencia técnica, y modelado operacional para garantizar consistencia lógica.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PILARES DE MARCA -->
+    <section class="scale-section section-padding" id="pilares">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Métricas de Ingeniería</span>
+                <h2 class="section-title">Valores tangibles reflejados en cada entrega.</h2>
+            </div>
+            
+            <div class="scale-wrapper">
+                <div class="scale-row">
+                    <span class="scale-name">PRECISIÓN</span>
+                    <span class="scale-symbol"><i class="fa-solid fa-crosshairs"></i></span>
+                    <span class="scale-value">Métrica Exacta</span>
+                    <div class="scale-bar-container"><div class="scale-bar-fill" data-width="100%"></div></div>
+                </div>
+                <div class="scale-row">
+                    <span class="scale-name">ESTABILIDAD</span>
+                    <span class="scale-symbol"><i class="fa-solid fa-cubes"></i></span>
+                    <span class="scale-value">Estructura Sólida</span>
+                    <div class="scale-bar-container"><div class="scale-bar-fill" data-width="100%"></div></div>
+                </div>
+                <div class="scale-row">
+                    <span class="scale-name">INNOVACIÓN</span>
+                    <span class="scale-symbol"><i class="fa-solid fa-lightbulb"></i></span>
+                    <span class="scale-value">Evolución Lógica</span>
+                    <div class="scale-bar-container"><div class="scale-bar-fill" data-width="100%"></div></div>
+                </div>
+                <div class="scale-row">
+                    <span class="scale-name">CONFIANZA</span>
+                    <span class="scale-symbol"><i class="fa-solid fa-handshake-angle"></i></span>
+                    <span class="scale-value">Garantía Core</span>
+                    <div class="scale-bar-container"><div class="scale-bar-fill" data-width="100%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact section-padding" id="contacto">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <span class="section-tag">Contacto</span>
+                <h3>Construyamos el próximo nivel de tu infraestructura</h3>
+                <p>¿Tienes un requerimiento técnico riguroso, una base de datos que optimizar o un sistema core que requiera migración estructural? Conversemos.</p>
+                <ul class="contact-details">
+                    <li><i class="fa-solid fa-envelope"></i> <span id="ui-contact-email">contacto@axeon.design</span></li>
+                    <li><i class="fa-solid fa-location-dot"></i> Ciudad de Guatemala / Remoto</li>
+                </ul>
+            </div>
+            
+            <div class="contact-form">
+                <form id="landing-contact-form">
+                    <div class="form-group">
+                        <label class="form-label">Nombre de la Empresa o Contacto</label>
+                        <input type="text" class="form-control" placeholder="Ej. Corporación Tecnológica S.A." required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Correo Electrónico Corporativo</label>
+                        <input type="email" class="form-control" placeholder="nombre@empresa.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Describa su Requerimiento Técnico</label>
+                        <textarea class="form-control" placeholder="Detalle brevemente las características técnicas de la solución o arquitectura que desea construir..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Enviar Requerimiento</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; <span id="ui-footer-year">2026</span> <span id="ui-footer-brand"></span>. Todos los derechos reservados.</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Archivo JavaScript Externo -->
+    <script src="script.js" defer></script>
+</body>
+</html>
